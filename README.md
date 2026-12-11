@@ -15,7 +15,7 @@
 </div>
 
 ---
-#OBS: o modelo deve ser baixado em separado e colocado na pasta models, https://drive.google.com/file/d/15xio54r5KfiTHB_vF5BhlG8H1Hkog9ii/view?usp=sharing
+# OBS: o modelo deve ser baixado em separado e colocado na pasta models, https://drive.google.com/file/d/15xio54r5KfiTHB_vF5BhlG8H1Hkog9ii/view?usp=sharing
 
 ## Sumário
 
