@@ -1,0 +1,1 @@
+Desenvolvedora Java com Spring Boot e SQL. Noções de Docker. Estudando computação em nuvem.

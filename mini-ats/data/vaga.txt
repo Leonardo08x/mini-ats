@@ -1,0 +1,2 @@
+Pessoa Desenvolvedora Python Pleno. Desenvolvimento de APIs REST e modelos de machine learning em produção na AWS. Obrigatórios: Python, AWS, machine learning, SQL. Desejável: Docker.
+

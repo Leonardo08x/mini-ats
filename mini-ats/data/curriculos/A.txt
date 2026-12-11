@@ -1,0 +1,1 @@
+Desenvolvedor com 4 anos de experiência. Treinei modelos de aprendizado de máquina em Python e os implantei na Amazon Web Services. Construí APIs REST com FastAPI e PostgreSQL.

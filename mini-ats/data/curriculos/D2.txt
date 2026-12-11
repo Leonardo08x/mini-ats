@@ -1,0 +1,1 @@
+Nome: Juliana Souza. 3 anos com Python e SQL, APIs REST em Django, deploy com Docker e AWS EC2. Projeto de classificação de texto com scikit-learn.

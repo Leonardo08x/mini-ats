@@ -1,0 +1,22 @@
+MARIANA ALVES
+Cientista de Dados Sênior
+mariana.alves@exemplo.com | (11) 91234-5678 | linkedin.com/in/mariana-alves-exemplo
+
+Resumo
+Cientista de dados com 7 anos de experiência construindo modelos de machine learning
+em produção. Atuo com Python, SQL e AWS (SageMaker, Lambda, S3), do protótipo ao
+monitoramento, sempre em times multidisciplinares.
+
+Experiência
+2021 - atual · Cientista de Dados Sênior · Empresa Fictícia S.A.
+- Modelos de classificação e previsão de demanda com scikit-learn e PyTorch.
+- APIs REST em FastAPI servindo modelos na AWS, empacotadas com Docker.
+2018 - 2021 · Analista de Dados · Startup Exemplo
+- Pipelines de dados em SQL e pandas; dashboards em Power BI.
+
+Formação
+Bacharelado em Ciência da Computação — Universidade Exemplo (2017)
+
+Idiomas
+Inglês avançado, espanhol intermediário.
+

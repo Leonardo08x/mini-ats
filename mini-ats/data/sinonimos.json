@@ -1,0 +1,8 @@
+{
+  "descricao": "Dicionário de sinônimos do RN02 (desligado por padrão). Formato: forma canônica -> variantes. Acentos e maiúsculas são ignorados.",
+  "sinonimos": {
+    "aws": ["Amazon Web Services"],
+    "machine learning": ["aprendizado de máquina", "aprendizagem de máquina", "aprendizado automático"]
+  }
+}
+

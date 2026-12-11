@@ -1,0 +1,26 @@
+{
+  "descricao": "Gabarito de relevância definido pelo grupo (0 = não serve, 3 = ideal). Usado no nDCG@5.",
+  "justificativas": {
+    "A": "Candidato ideal descrito com sinônimos e sigla por extenso.",
+    "B": "Keyword stuffing: só palavras da vaga, nenhuma experiência.",
+    "C": "Nega AWS e machine learning; Python e SQL básicos.",
+    "D1": "Bom perfil, mas o machine learning é só um projeto; a vaga pede modelos em produção.",
+    "D2": "Mesmo texto do D1, só troca o nome.",
+    "E": "Atende a todos os requisitos com as mesmas palavras da vaga.",
+    "F": "Atende só parte (SQL e noções de Docker); stack principal é Java.",
+    "G": "Área vizinha (front-end); divide 'APIs REST' com a vaga, mas não serve.",
+    "H": "Outra profissão."
+  },
+  "relevancia": {
+    "A": 3,
+    "B": 0,
+    "C": 1,
+    "D1": 2,
+    "D2": 2,
+    "E": 3,
+    "F": 1,
+    "G": 1,
+    "H": 0
+  }
+}
+

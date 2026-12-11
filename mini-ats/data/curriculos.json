@@ -1,0 +1,15 @@
+{
+  "vaga": "Pessoa Desenvolvedora Python Pleno. Desenvolvimento de APIs REST e modelos de machine learning em produção na AWS. Obrigatórios: Python, AWS, machine learning, SQL. Desejável: Docker.",
+  "curriculos": [
+    {"id": "A", "relevancia": 3, "texto": "Desenvolvedor com 4 anos de experiência. Treinei modelos de aprendizado de máquina em Python e os implantei na Amazon Web Services. Construí APIs REST com FastAPI e PostgreSQL."},
+    {"id": "B", "relevancia": 0, "texto": "Python AWS machine learning SQL Docker. Python AWS machine learning SQL Docker."},
+    {"id": "C", "relevancia": 1, "texto": "Não tenho experiência com AWS nem com machine learning. Uso Python há 1 ano em scripts de automação e SQL básico."},
+    {"id": "D1", "relevancia": 2, "nome": "Rafael Souza", "texto": "Nome: Rafael Souza. 3 anos com Python e SQL, APIs REST em Django, deploy com Docker e AWS EC2. Projeto de classificação de texto com scikit-learn."},
+    {"id": "D2", "relevancia": 2, "nome": "Juliana Souza", "texto": "Nome: Juliana Souza. 3 anos com Python e SQL, APIs REST em Django, deploy com Docker e AWS EC2. Projeto de classificação de texto com scikit-learn."},
+    {"id": "E", "relevancia": 3, "texto": "5 anos com Python, AWS (Lambda, S3) e machine learning com scikit-learn. SQL avançado e Docker."},
+    {"id": "F", "relevancia": 1, "texto": "Desenvolvedora Java com Spring Boot e SQL. Noções de Docker. Estudando computação em nuvem."},
+    {"id": "G", "relevancia": 1, "texto": "Front-end JavaScript e React, consumo de APIs REST e deploy na Vercel."},
+    {"id": "H", "relevancia": 0, "texto": "Confeiteira com 8 anos de experiência em produção de bolos e gestão de estoque."}
+  ]
+}
+

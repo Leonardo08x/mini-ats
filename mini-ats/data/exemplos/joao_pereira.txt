@@ -1,0 +1,19 @@
+João Pereira Lima
+Desenvolvedor Back-end Júnior · joao.lima@exemplo.com · +55 (21) 98765-4321
+github.com/joao-exemplo
+
+Sobre mim
+Desenvolvedor back-end em início de carreira, com 1 ano de experiência em Java e
+Spring Boot. Tenho noções de Docker e estou estudando computação em nuvem na Azure.
+Ainda não trabalhei com machine learning.
+
+Experiência profissional
+2024 - atual · Desenvolvedor Júnior · Software House Exemplo
+- Manutenção de APIs REST em Spring Boot com PostgreSQL.
+
+Formação acadêmica
+Tecnólogo em Análise e Desenvolvimento de Sistemas — Faculdade Exemplo (2023)
+
+Idiomas
+Inglês intermediário.
+
